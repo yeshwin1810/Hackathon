@@ -1,0 +1,18 @@
+{
+  "name": "smart-medicine-companion",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix web run dev",
+    "mobile": "npm --prefix mobile run start"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.99.3",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.577.0",
+    "next": "^16.2.1",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "tailwind-merge": "^3.5.0",
+    "zustand": "^5.0.12"
+  }
+}
